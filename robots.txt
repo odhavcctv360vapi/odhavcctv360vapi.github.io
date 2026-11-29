@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://odhavcctv360.github.io/sitemap.xml
+Sitemap: https://odhavcctv360vapi.github.io/sitemap.xml
